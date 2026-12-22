@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://birhanmelese314-cyber.github.io/ubiquitous-parakeet/sitemap.xml
